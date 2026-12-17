@@ -1,0 +1,16 @@
+# STM32CubeIDE build output
+Debug/
+Release/
+
+# Eclipse / CubeIDE workspace metadata (a workspace is per machine)
+.metadata/
+workspace/
+RemoteSystemsTempFiles/
+
+# CubeMX backups
+*.ioc.bak
+Backup/
+
+# OS / editor noise
+Thumbs.db
+.vscode/
