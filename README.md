@@ -5,16 +5,19 @@ Each project lives in its own folder under `projects/`, has its own CubeMX
 `.ioc` file, builds in STM32CubeIDE, and has a write-up in `docs/` explaining
 every click and every line that was added.
 
-| # | Project | What you learn | Status |
-|---|---------|----------------|--------|
-| 01 | [GPIO blinky + button](docs/01-gpio-blinky.md) | CubeMX pin setup, HAL GPIO, active-low button, debounce, non-blocking timing with `HAL_GetTick()` | **done, runs on the board** |
-| 02 | UART "printf" over the ST-LINK | USART2 → virtual COM port, `printf` retarget, a serial terminal | next |
-| 03 | Button on an interrupt (EXTI) | NVIC, interrupt callbacks, `volatile`, why ISRs stay short | planned |
-| 04 | Timers and PWM | periodic timer interrupt, PWM duty cycle (LED dimming) | planned (prepares the servo) |
-| 05 | CAN in loopback | bxCAN bit timing, filters, TX/RX without any wiring; clock switched to the 8 MHz HSE | planned |
-| 06 | CAN node A (STM32) ↔ node B (ESP32) | two transceivers, 120 Ω termination, frames between two boards, ESP32 TWAI driver | planned |
-| 07 | Modbus RTU sensor (XY-MD02) | RS-485, Modbus master, CRC, reading temperature/humidity | later – to be discussed |
-| 08 | Servo SG90 | 50 Hz PWM, 1–2 ms pulses, mapping an angle to a pulse | later – to be discussed |
+| # | Project | What you learn | Status | Demo |
+|---|---------|----------------|--------|------|
+| 01 | [GPIO blinky + button](docs/01-gpio-blinky.md) | CubeMX pin setup, HAL GPIO, active-low button, debounce, non-blocking timing with `HAL_GetTick()` | **done, runs on the board** | [▶ demo](docs/01-gpio-blinky.md#demo) |
+| 02 | UART "printf" over the ST-LINK | USART2 → virtual COM port, `printf` retarget, a serial terminal | next | – |
+| 03 | Button on an interrupt (EXTI) | NVIC, interrupt callbacks, `volatile`, why ISRs stay short | planned | – |
+| 04 | Timers and PWM | periodic timer interrupt, PWM duty cycle (LED dimming) | planned (prepares the servo) | – |
+| 05 | CAN in loopback | bxCAN bit timing, filters, TX/RX without any wiring; clock switched to the 8 MHz HSE | planned | – |
+| 06 | CAN node A (STM32) ↔ node B (ESP32) | two transceivers, 120 Ω termination, frames between two boards, ESP32 TWAI driver | planned | – |
+| 07 | Modbus RTU sensor (XY-MD02) | RS-485, Modbus master, CRC, reading temperature/humidity | later – to be discussed | – |
+| 08 | Servo SG90 | 50 Hz PWM, 1–2 ms pulses, mapping an angle to a pulse | later – to be discussed | – |
+
+Each project doc opens with a short GIF and a link to the full video.
+How to record and convert them: [docs/media/README.md](docs/media/README.md).
 
 ## Hardware
 
@@ -56,10 +59,12 @@ The GUI way (CubeIDE hammer / Run button) is described in each project's doc.
 ```
 stm32-nucleo-series/
 ├─ README.md            this file: roadmap + how to build
-├─ docs/                one write-up per project (+ screenshots in docs/img)
+├─ docs/                one write-up per project
+│  ├─ img/              screenshots
+│  └─ media/            demo GIFs (+ how to record them)
 ├─ projects/
 │  └─ 01_gpio_blinky/   CubeMX .ioc + generated CubeIDE project + our code
-└─ scripts/             build.ps1, flash.ps1, peek.ps1
+└─ scripts/             build.ps1, flash.ps1, peek.ps1, make-gif.ps1
 ```
 
 Why `C:\dev\...` and not the Desktop: the Windows user folder has a space in its

@@ -11,6 +11,10 @@ RemoteSystemsTempFiles/
 *.ioc.bak
 Backup/
 
+# Full-size demo videos: upload to GitHub instead of committing (see docs/media/README.md)
+docs/media/upload/
+*.mov
+
 # OS / editor noise
 Thumbs.db
 .vscode/

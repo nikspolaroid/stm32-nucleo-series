@@ -3,6 +3,26 @@
 **Date:** 2026-12-17 · **Board:** NUCLEO-F446RE · **Tools:** STM32CubeMX 6.18, STM32CubeIDE 2.3.0, STM32Cube FW_F4 1.28.3
 **Folder:** `projects/01_gpio_blinky`
 
+## Demo
+
+![Project 01 demo: pressing B1 changes the LD2 blink speed](media/01-gpio-blinky.gif)
+
+Each press of the blue **B1** button changes how fast the **green LD2** blinks.
+The **red** LEDs are not ours: the one at the top is the ST-LINK's LD1 (USB/debug
+activity) and the one near the USB connector is LD3 (power).
+
+<details>
+<summary>Second angle: the board with the code in CubeIDE behind it</summary>
+
+![Board in front of CubeIDE](media/01-gpio-blinky-ide.gif)
+
+</details>
+
+<!-- Full-quality videos: drag docs/media/upload/01-gpio-blinky.mp4 and
+     01-gpio-blinky-ide.mp4 into this file in the GitHub web editor and put the
+     generated https://github.com/user-attachments/assets/... links here. -->
+*Full-quality video: link added after the first push to GitHub.*
+
 ## 1. What it does
 
 - The green LED **LD2** blinks continuously.
