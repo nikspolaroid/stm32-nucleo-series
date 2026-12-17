@@ -18,10 +18,20 @@ activity) and the one near the USB connector is LD3 (power).
 
 </details>
 
-<!-- Full-quality videos: drag docs/media/upload/01-gpio-blinky.mp4 and
-     01-gpio-blinky-ide.mp4 into this file in the GitHub web editor and put the
-     generated https://github.com/user-attachments/assets/... links here. -->
-*Full-quality video: link added after the first push to GitHub.*
+**Full-quality video:**
+
+
+
+https://github.com/user-attachments/assets/df732dee-0f79-4cc6-ba52-ee53a547f178
+
+**Second angle (CubeIDE in the background):**
+
+
+
+https://github.com/user-attachments/assets/b8f20fa2-c39c-4225-b763-3307988cf2eb
+
+
+
 
 ## 1. What it does
 
